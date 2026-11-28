@@ -1,0 +1,11 @@
+{
+  "name": "pixelpure-ai",
+  "version": "1.0.0",
+  "description": "PIXELPURE AI - Intelligent Media Processing & Cleanup Studio",
+  "scripts": {
+    "build": "cd client && npm run build",
+    "start": "python -m server.app",
+    "dev:backend": "python -m server.app",
+    "dev:frontend": "cd client && npm run dev"
+  }
+}
